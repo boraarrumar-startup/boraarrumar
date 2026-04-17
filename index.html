@@ -1,0 +1,1576 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BoraArrumar! — Manual Visual Técnico: guia de identidade visual, design system e documentação de UI para desenvolvedores e designers.">
+  <title>BoraArrumar! — Manual Visual Técnico</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================
+       SIDEBAR NAVIGATION
+       ============================================ -->
+  <button class="mobile-menu-toggle" id="menuToggle" aria-label="Abrir menu de navegação">☰</button>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-brand">Bora<span>Arrumar!</span></div>
+        <div class="sidebar-subtitle">Manual Visual Técnico</div>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Navegação principal">
+        <div class="sidebar-section-label">Fundamentos</div>
+        <a href="#introducao"><span class="nav-icon">📋</span> Introdução</a>
+        <a href="#naming"><span class="nav-icon">✏️</span> Naming</a>
+        <a href="#tipografia"><span class="nav-icon">🔤</span> Tipografia</a>
+        <a href="#cores"><span class="nav-icon">🎨</span> Paleta de Cores</a>
+
+        <div class="sidebar-section-label">Identidade</div>
+        <a href="#logo"><span class="nav-icon">⚡</span> Direção da Logo</a>
+        <a href="#mascote"><span class="nav-icon">🤖</span> Mascote</a>
+        <a href="#voz"><span class="nav-icon">💬</span> Tom de Voz</a>
+
+        <div class="sidebar-section-label">Interface</div>
+        <a href="#componentes"><span class="nav-icon">🧩</span> Componentes de UI</a>
+        <a href="#aplicacao"><span class="nav-icon">📱</span> Aplicação no Produto</a>
+        <a href="#acessibilidade"><span class="nav-icon">♿</span> Acessibilidade</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        BoraArrumar! © 2026 — Confidencial
+      </div>
+    </aside>
+
+    <!-- ============================================
+         MAIN CONTENT
+         ============================================ -->
+    <main class="main-content">
+
+      <!-- ==========================================
+           HERO
+           ========================================== -->
+      <header class="hero" id="introducao">
+        <div class="hero-badge">📍 GovTech • Inteligência Urbana • Participação Popular</div>
+        <h1>Bora<span class="accent">Arrumar!</span></h1>
+        <p class="hero-description">
+          Uma convocação à participação. Não um serviço. Não um portal. Uma ferramenta GovTech que conecta o cidadão nordestino ao poder público — juntos, identificando e resolvendo os problemas da cidade.
+        </p>
+        <p class="hero-description" style="margin-top: -16px;">
+          Este documento é o <strong>guia visual técnico</strong> do BoraArrumar!. Ele serve como referência para <strong>desenvolvedores e designers</strong> na implementação da identidade visual, componentes de interface e padrões de acessibilidade no app.
+        </p>
+        <div class="hero-meta">
+          <div class="hero-meta-item">
+            <span class="hero-meta-label">Tipo</span>
+            <span class="hero-meta-value">Identidade visual</span>
+          </div>
+          <div class="hero-meta-item">
+            <span class="hero-meta-label">Região</span>
+            <span class="hero-meta-value">Pernambuco, Brasil</span>
+          </div>
+          <div class="hero-meta-item">
+            <span class="hero-meta-label">Ano</span>
+            <span class="hero-meta-value">2026</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- ==========================================
+           SEÇÃO 1 — CONCEITO & DIFERENCIAÇÃO
+           ========================================== -->
+      <section class="section" id="conceito">
+        <div class="section-number">Seção 01</div>
+        <h2>Conceito da Marca</h2>
+        <p class="section-description">
+          A marca carrega a energia da participação cidadã ativa: registra, geolocaliza e organiza dados urbanos para que cidadãos e poder público trabalhem juntos na melhoria da cidade. Como GovTech, o app é uma ponte — não uma trincheira.
+        </p>
+
+        <div class="subsection">
+          <h3><span class="icon">🎯</span> Emoção Transmitida</h3>
+          <ul class="micro-list">
+            <li><span class="icon">⚡</span> <strong>Ação imediata</strong> — não é reclamação, é participação ativa e organizada</li>
+            <li><span class="icon">🤝</span> <strong>Colaboração cidadão + governo</strong> — juntos pelo mesmo objetivo</li>
+            <li><span class="icon">📊</span> <strong>Confiança técnica</strong> — dados, mapas, transparência para todos</li>
+            <li><span class="icon">🌴</span> <strong>Orgulho local</strong> — do nordeste, para a cidade</li>
+            <li><span class="icon">🏛️</span> <strong>GovTech colaborativa</strong> — o poder público também participa e se beneficia dos dados</li>
+          </ul>
+        </div>
+
+        <div class="subsection">
+          <h3><span class="icon">🆚</span> Diferenciação</h3>
+          <p>Apps governamentais tradicionais comunicam institucionalidade e burocracia. O BoraArrumar! comunica <strong>agilidade, tecnologia e colaboração</strong> — conectando cidadão e gestão pública de forma moderna.</p>
+
+          <table class="diff-table">
+            <thead>
+              <tr>
+                <th>Apps Governamentais</th>
+                <th>BoraArrumar!</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="old">Formulários longos</td>
+                <td class="new">Foto + local = feito</td>
+              </tr>
+              <tr>
+                <td class="old">Tom burocrático</td>
+                <td class="new">Tom direto e colaborativo</td>
+              </tr>
+              <tr>
+                <td class="old">Visual de órgão público</td>
+                <td class="new">Visual urbano e tecnológico</td>
+              </tr>
+              <tr>
+                <td class="old">Sem retorno ao cidadão</td>
+                <td class="new">Gamificação + recompensas</td>
+              </tr>
+              <tr>
+                <td class="old">Dados fechados</td>
+                <td class="new">Transparência fiscal aberta</td>
+              </tr>
+              <tr>
+                <td class="old">Estética densa e cansativa</td>
+                <td class="new">Interface mobile-first limpa</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SEÇÃO 2 — NAMING
+           ========================================== -->
+      <section class="section" id="naming">
+        <div class="section-number">Seção 02</div>
+        <h2>Naming</h2>
+        <p class="section-description">
+          O nome correto da marca é <strong>BoraArrumar!</strong> — grafado em CamelCase com exclamação ao final. O "!" é parte integrante do nome e reforça o tom de urgência e convocação.
+        </p>
+
+        <div class="naming-grid">
+          <!-- Correto -->
+          <div class="naming-card naming-correct">
+            <div class="naming-card-header">✓ Uso Correto</div>
+            <div class="naming-example">BoraArrumar!</div>
+            <p class="naming-note">CamelCase + exclamação. Sempre assim em títulos, UI, e comunicação.</p>
+          </div>
+          <div class="naming-card naming-correct">
+            <div class="naming-card-header">✓ Uso Correto</div>
+            <div class="naming-example">BoraArrumar! App</div>
+            <p class="naming-note">Quando referenciado como produto, manter a marca intacta antes do complemento.</p>
+          </div>
+
+          <!-- Incorreto -->
+          <div class="naming-card naming-incorrect">
+            <div class="naming-card-header">✕ Uso Incorreto</div>
+            <div class="naming-example">boraarrumar</div>
+            <p class="naming-note">Não usar tudo em minúscula. Perde a identidade visual e a força do nome.</p>
+          </div>
+          <div class="naming-card naming-incorrect">
+            <div class="naming-card-header">✕ Uso Incorreto</div>
+            <div class="naming-example">Bora Arrumar</div>
+            <p class="naming-note">Sem espaço entre as palavras. Não é frase — é marca. Sem o "!" perde urgência.</p>
+          </div>
+          <div class="naming-card naming-incorrect">
+            <div class="naming-card-header">✕ Uso Incorreto</div>
+            <div class="naming-example">BORAARRUMAR!</div>
+            <p class="naming-note">Não usar em caixa alta. Soa agressivo e perde a elegância do CamelCase.</p>
+          </div>
+          <div class="naming-card naming-incorrect">
+            <div class="naming-card-header">✕ Uso Incorreto</div>
+            <div class="naming-example">Bora arrumar!</div>
+            <p class="naming-note">Não separar e não usar minúscula no "arrumar". É uma marca, não uma frase.</p>
+          </div>
+        </div>
+
+        <div class="callout callout-info" style="margin-top: var(--space-xl);">
+          <span class="callout-icon">ℹ️</span>
+          <div>
+            <strong>Na tipografia da logo:</strong> aplique Inter Bold para "BoraArrumar" e Inter ExtraBold para "!" — o ponto de exclamação recebe 10% mais peso visual (conforme definido na direção de logo).
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SEÇÃO 3 — TIPOGRAFIA
+           ========================================== -->
+      <section class="section" id="tipografia">
+        <div class="section-number">Seção 03</div>
+        <h2>Tipografia</h2>
+        <p class="section-description">
+          O sistema tipográfico usa duas fontes open source do Google Fonts, cada uma com papel estratégico definido na identidade do produto.
+        </p>
+
+        <!-- Font Cards -->
+        <div class="font-showcase">
+          <!-- Inter -->
+          <div class="font-card">
+            <span class="font-card-badge primary">Fonte Principal</span>
+            <div class="font-card-name inter">Inter</div>
+            <div class="font-card-author">Rasmus Andersson · Google Fonts (open source)</div>
+            <p class="font-card-desc">
+              Projetada para interfaces digitais e leitura em telas. Letterforms neutras com abertura generosa garantem legibilidade até em 12px. O estilo neo-grotesco comunica tecnologia sem pretensão — direto, funcional, sem enrolação.
+            </p>
+            <div class="font-card-specimen inter">BoraArrumar!</div>
+            <div class="font-card-specimen inter" style="font-size: 22px; font-weight: 400; color: var(--cinza-carvao); margin-bottom: var(--space-md);">
+              Cidade com defeito? Cobra!
+            </div>
+            <div class="font-weights">
+              <span class="font-weight-tag"><strong>700</strong> Bold</span>
+              <span class="font-weight-tag"><strong>600</strong> SemiBold</span>
+              <span class="font-weight-tag"><strong>500</strong> Medium</span>
+              <span class="font-weight-tag"><strong>400</strong> Regular</span>
+            </div>
+            <div class="font-fallback">
+              <div class="font-fallback-label">Fallback Stack</div>
+              <code>"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif</code>
+            </div>
+          </div>
+
+          <!-- Space Grotesk -->
+          <div class="font-card">
+            <span class="font-card-badge secondary">Fonte Secundária</span>
+            <div class="font-card-name space">Space Grotesk</div>
+            <div class="font-card-author">Florian Karsten · Google Fonts (open source)</div>
+            <p class="font-card-desc">
+              Caráter técnico e levemente não-conformista. Numerais tabulares ideais para denúncias, gastos públicos e coordenadas GPS. Diferencia dados de texto narrativo, criando hierarquia visual clara no mapa inteligente.
+            </p>
+            <div class="font-card-specimen space">1.247 denúncias</div>
+            <div class="font-card-specimen space" style="font-size: 22px; font-weight: 400; color: var(--cinza-carvao); margin-bottom: var(--space-md);">
+              R$ 42.580,00 · -8.0578, -34.8829
+            </div>
+            <div class="font-weights">
+              <span class="font-weight-tag"><strong>700</strong> Bold</span>
+              <span class="font-weight-tag"><strong>600</strong> SemiBold</span>
+              <span class="font-weight-tag"><strong>500</strong> Medium</span>
+              <span class="font-weight-tag"><strong>400</strong> Regular</span>
+            </div>
+            <div class="font-fallback">
+              <div class="font-fallback-label">Fallback Stack</div>
+              <code>"Space Grotesk", "DM Sans", "IBM Plex Sans", sans-serif</code>
+            </div>
+          </div>
+        </div>
+
+        <!-- Aplicação -->
+        <div class="subsection">
+          <h3><span class="icon">🏗️</span> Aplicação no Produto</h3>
+          <p>Inter é usada em logotipo, títulos, botões, labels de UI e todo o app. Space Grotesk assume dados no mapa, valores numéricos, cartões de estatísticas e destaques de transparência fiscal.</p>
+        </div>
+
+        <!-- Type Scale -->
+        <div class="subsection">
+          <h3><span class="icon">📐</span> Escala Tipográfica Mobile-First</h3>
+          <table class="type-scale">
+            <thead>
+              <tr>
+                <th>Nível</th>
+                <th>Tamanho</th>
+                <th>Peso</th>
+                <th>Uso</th>
+                <th>Exemplo</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="usage-tag">Display / Hero</span></td>
+                <td class="size-mono">32–40px</td>
+                <td>Bold 700</td>
+                <td>Slogan, splash screen</td>
+                <td class="sample-text" style="font-size: 28px; font-weight: 700;">BoraArrumar!</td>
+              </tr>
+              <tr>
+                <td><span class="usage-tag">H1 — Título</span></td>
+                <td class="size-mono">24–28px</td>
+                <td>Bold 700</td>
+                <td>Título de tela</td>
+                <td class="sample-text" style="font-size: 22px; font-weight: 700;">Mapa de Denúncias</td>
+              </tr>
+              <tr>
+                <td><span class="usage-tag">H2 — Subtítulo</span></td>
+                <td class="size-mono">20px</td>
+                <td>SemiBold 600</td>
+                <td>Categoria, subseção</td>
+                <td class="sample-text" style="font-size: 18px; font-weight: 600;">Bairro de Boa Viagem</td>
+              </tr>
+              <tr>
+                <td><span class="usage-tag">Body Large</span></td>
+                <td class="size-mono">16px</td>
+                <td>Regular 400</td>
+                <td>Descrição de denúncia</td>
+                <td class="sample-text" style="font-size: 16px; font-weight: 400;">Buraco na Rua da Aurora</td>
+              </tr>
+              <tr>
+                <td><span class="usage-tag">Body Default</span></td>
+                <td class="size-mono">14px</td>
+                <td>Regular 400</td>
+                <td>Texto de interface geral</td>
+                <td class="sample-text" style="font-size: 14px; font-weight: 400;">Registrado há 3 dias por 12 cidadãos</td>
+              </tr>
+              <tr>
+                <td><span class="usage-tag">Label / Caption</span></td>
+                <td class="size-mono">12px</td>
+                <td>Medium 500</td>
+                <td>Metadado, timestamp</td>
+                <td class="sample-text" style="font-size: 12px; font-weight: 500; font-family: var(--font-secondary);">14:32 · 15 Abr 2025</td>
+              </tr>
+              <tr>
+                <td><span class="usage-tag">Micro</span></td>
+                <td class="size-mono">10–11px</td>
+                <td>Regular 400</td>
+                <td>Aviso legal, tooltips</td>
+                <td class="sample-text" style="font-size: 11px; font-weight: 400; color: var(--cinza-medio);">Dados sujeitos à verificação</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SEÇÃO 4 — PALETA DE CORES
+           ========================================== -->
+      <section class="section" id="cores">
+        <div class="section-number">Seção 04</div>
+        <h2>Paleta de Cores</h2>
+        <p class="section-description">
+          Cores definidas estrategicamente para comunicar agilidade, confiança técnica e ação. Cada cor tem papel claro — e regras de onde usar e onde evitar.
+        </p>
+
+        <div class="callout callout-warning">
+          <span class="callout-icon">🔄</span>
+          <div>
+            <strong>Paleta em evolução:</strong> estas cores representam a direção visual atual do projeto. À medida que o BoraArrumar! evolui, a paleta pode ser ajustada para melhor atender às necessidades do produto e dos usuários. Qualquer alteração será documentada e atualizada neste guia.
+          </div>
+        </div>
+
+        <!-- ======== PRIMARY COLOR HERO ======== -->
+        <div class="primary-color-hero">
+          <div class="primary-hero-swatch">
+            <div class="primary-hero-swatch-label">Cor Principal</div>
+            <div class="primary-hero-swatch-hex">#E84C1D</div>
+            <div class="primary-hero-swatch-name">Laranja Urgente</div>
+          </div>
+          <div class="primary-hero-info">
+            <span class="primary-hero-badge">★ Cor primária do app</span>
+            <h4 class="primary-hero-title">Esta é a cor principal do BoraArrumar!</h4>
+            <p class="primary-hero-desc">
+              Urgência sem agressividade. Alta visibilidade sobre mapas. Associação cultural com energia nordestina. Mantém-se <strong>idêntica em light e dark mode</strong> — é âncora de identidade e não sofre adaptação.
+            </p>
+            <div class="primary-hero-usage">
+              <span class="primary-hero-usage-tag">📍 Botões primários (CTA)</span>
+              <span class="primary-hero-usage-tag">🗺️ Marcadores no mapa</span>
+              <span class="primary-hero-usage-tag">📱 Ícone do app</span>
+              <span class="primary-hero-usage-tag">⚡ Logo (símbolo)</span>
+              <span class="primary-hero-usage-tag">➕ FAB (ação principal)</span>
+              <span class="primary-hero-usage-tag">🔗 Links e destaques</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ======== STRATEGIC EXPLANATION ======== -->
+        <div class="strategy-card">
+          <h4>🧠 Por que essas cores?</h4>
+          <p>
+            A paleta foi construída com intenção estratégica: o <strong>Laranja Urgente</strong> comunica ação imediata sem agressividade — é a cor de alerta que diz "faça agora". O <strong>Azul-Escuro Noite</strong> serve como âncora visual que transmite autoridade técnica sem parecer governamental — remete à cidade à noite, quando os problemas ficam mais visíveis. As <strong>cores de estado</strong> (verde, amarelo, vermelho, azul) seguem convenções universais de UX e mantêm hues distintas para acessibilidade em daltonismo.
+          </p>
+        </div>
+
+        <!-- ======== COMPLETE COLOR CATALOG ======== -->
+        <div class="subsection">
+          <h3><span class="icon">📋</span> Catálogo Completo de Cores</h3>
+        </div>
+
+        <!-- Primária & Secundária -->
+        <div class="color-category">
+          <div class="color-category-title">Cores de Marca</div>
+          <div class="color-grid">
+            <div class="color-swatch">
+              <div class="color-swatch-preview" style="background: #E84C1D;">
+                <span class="contrast-sample" style="color: #FFFFFF;">Aa</span>
+              </div>
+              <div class="color-swatch-info">
+                <div class="color-swatch-name">Laranja Urgente</div>
+                <div class="color-swatch-hex">#E84C1D</div>
+                <span class="color-swatch-type primary-type">Primária</span>
+                <div class="color-swatch-usage">CTA principal, símbolo da logo, marcadores no mapa, ícone do app, botões primários, FAB.</div>
+              </div>
+            </div>
+            <div class="color-swatch">
+              <div class="color-swatch-preview" style="background: #0D1B2A;">
+                <span class="contrast-sample" style="color: #FFFFFF;">Aa</span>
+              </div>
+              <div class="color-swatch-info">
+                <div class="color-swatch-name">Azul-Escuro Noite</div>
+                <div class="color-swatch-hex">#0D1B2A</div>
+                <span class="color-swatch-type secondary-type">Secundária</span>
+                <div class="color-swatch-usage">Wordmark, títulos, background dark mode, headers, cards de dados.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Neutras -->
+        <div class="color-category">
+          <div class="color-category-title">Cores Neutras</div>
+          <div class="color-grid">
+            <div class="color-swatch">
+              <div class="color-swatch-preview" style="background: #3D3D3D;">
+                <span class="contrast-sample" style="color: #FFFFFF;">Aa</span>
+              </div>
+              <div class="color-swatch-info">
+                <div class="color-swatch-name">Cinza Carvão</div>
+                <div class="color-swatch-hex">#3D3D3D</div>
+                <span class="color-swatch-type neutral-type">Neutra</span>
+                <div class="color-swatch-usage">Corpo de texto, descrições, metadados. Substitui preto puro.</div>
+              </div>
+            </div>
+            <div class="color-swatch">
+              <div class="color-swatch-preview" style="background: #6E6E6E;">
+                <span class="contrast-sample" style="color: #FFFFFF;">Aa</span>
+              </div>
+              <div class="color-swatch-info">
+                <div class="color-swatch-name">Cinza Médio</div>
+                <div class="color-swatch-hex">#6E6E6E</div>
+                <span class="color-swatch-type neutral-type">Neutra</span>
+                <div class="color-swatch-usage">Timestamps, labels, texto auxiliar, placeholders.</div>
+              </div>
+            </div>
+            <div class="color-swatch">
+              <div class="color-swatch-preview" style="background: #F2F2F2; border-bottom: 1px solid #ddd;">
+                <span class="contrast-sample" style="color: #3D3D3D;">Aa</span>
+              </div>
+              <div class="color-swatch-info">
+                <div class="color-swatch-name">Cinza Claro</div>
+                <div class="color-swatch-hex">#F2F2F2</div>
+                <span class="color-swatch-type neutral-type">Neutra</span>
+                <div class="color-swatch-usage">Backgrounds de listas, cards e separadores.</div>
+              </div>
+            </div>
+            <div class="color-swatch">
+              <div class="color-swatch-preview" style="background: #FFFFFF; border-bottom: 1px solid #ddd;">
+                <span class="contrast-sample" style="color: #3D3D3D;">Aa</span>
+              </div>
+              <div class="color-swatch-info">
+                <div class="color-swatch-name">Branco Puro</div>
+                <div class="color-swatch-hex">#FFFFFF</div>
+                <span class="color-swatch-type neutral-type">Neutra</span>
+                <div class="color-swatch-usage">Background principal, texto em fundos escuros.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Estado -->
+        <div class="color-category">
+          <div class="color-category-title">Cores de Estado</div>
+          <div class="color-grid">
+            <div class="color-swatch">
+              <div class="color-swatch-preview" style="background: #1BAB6B;">
+                <span class="contrast-sample" style="color: #FFFFFF;">✓ Resolvido</span>
+              </div>
+              <div class="color-swatch-info">
+                <div class="color-swatch-name">Verde Resolvido</div>
+                <div class="color-swatch-hex">#1BAB6B</div>
+                <span class="color-swatch-type state-type">Estado</span>
+                <div class="color-swatch-usage">Sucesso: confirmações, problema resolvido, recompensa.</div>
+              </div>
+            </div>
+            <div class="color-swatch">
+              <div class="color-swatch-preview" style="background: #F5A623;">
+                <span class="contrast-sample" style="color: #FFFFFF;">⚠ Pendente</span>
+              </div>
+              <div class="color-swatch-info">
+                <div class="color-swatch-name">Amarelo Pendente</div>
+                <div class="color-swatch-hex">#F5A623</div>
+                <span class="color-swatch-type state-type">Estado</span>
+                <div class="color-swatch-usage">Alerta: denúncia pendente, prazo próximo, aviso.</div>
+              </div>
+            </div>
+            <div class="color-swatch">
+              <div class="color-swatch-preview" style="background: #D0021B;">
+                <span class="contrast-sample" style="color: #FFFFFF;">✕ Crítico</span>
+              </div>
+              <div class="color-swatch-info">
+                <div class="color-swatch-name">Vermelho Crítico</div>
+                <div class="color-swatch-hex">#D0021B</div>
+                <span class="color-swatch-type state-type">Estado</span>
+                <div class="color-swatch-usage">Erro: falha de envio, dado inválido, rejeição.</div>
+              </div>
+            </div>
+            <div class="color-swatch">
+              <div class="color-swatch-preview" style="background: #1A73E8;">
+                <span class="contrast-sample" style="color: #FFFFFF;">ℹ Info</span>
+              </div>
+              <div class="color-swatch-info">
+                <div class="color-swatch-name">Azul Informação</div>
+                <div class="color-swatch-hex">#1A73E8</div>
+                <span class="color-swatch-type state-type">Estado</span>
+                <div class="color-swatch-usage">Informação: dicas, tutoriais, notificações neutras.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ======== COLOR DO / DON'T ======== -->
+        <div class="subsection">
+          <h3><span class="icon">🎯</span> Aplicação das Cores — Onde Usar e Onde Evitar</h3>
+          <p>Para cada cor, referência rápida de aplicação correta. Seguir à risca para manter consistência visual.</p>
+        </div>
+
+        <!-- COR PRIMÁRIA: DO / DON'T -->
+        <div class="subsection">
+          <h3 style="font-size: 17px;"><span class="icon">🟠</span> Laranja Urgente #E84C1D — Aplicação</h3>
+          <div class="color-usage-grid">
+            <div class="color-usage-card do">
+              <div class="color-usage-header">✓ Usar assim</div>
+              <div class="color-usage-body">
+                <div class="color-usage-example" style="background: #E84C1D; color: #FFF; border-radius: 10px; padding: 14px;">
+                  📍 Reportar Problema
+                </div>
+                <div class="color-usage-text">Botões primários (CTA) — sempre com texto branco. A ação principal do app.</div>
+                <div class="color-usage-example" style="background: #0D1B2A; color: #E84C1D; border-radius: 10px; padding: 12px; font-size: 22px;">
+                  <span style="font-weight: 800;">20</span> <span style="font-size: 12px; color: #A0AEC0;"> Ocorrências</span>
+                </div>
+                <div class="color-usage-text">Números de destaque sobre fundo escuro — dados que precisam chamar atenção.</div>
+              </div>
+            </div>
+            <div class="color-usage-card dont">
+              <div class="color-usage-header">✕ Evitar</div>
+              <div class="color-usage-body">
+                <div class="color-usage-example" style="background: #E84C1D; color: #FFF; border-radius: 10px; padding: 14px;">
+                  Esse é o corpo de texto do app inteiro em laranja
+                </div>
+                <div class="color-usage-text">Nunca usar como cor de texto corrido. O laranja é para ação, não leitura.</div>
+                <div class="color-usage-example" style="background: #E84C1D; color: #E84C1D; border-radius: 10px; padding: 12px; border: 2px solid #E84C1D;">
+                  <span style="background: rgba(255,255,255,0.3); padding: 4px 12px; border-radius: 6px; color: #FFF; font-size: 12px;">Cancelar</span>
+                  <span style="background: rgba(255,255,255,0.3); padding: 4px 12px; border-radius: 6px; color: #FFF; font-size: 12px; margin-left: 6px;">OK</span>
+                </div>
+                <div class="color-usage-text">Nunca usar em múltiplos botões na mesma tela. Reservar apenas para a ação principal.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORES DE ESTADO: DO / DON'T -->
+        <div class="subsection">
+          <h3 style="font-size: 17px;"><span class="icon">🚦</span> Cores de Estado — Aplicação</h3>
+          <div class="color-usage-grid">
+            <div class="color-usage-card do">
+              <div class="color-usage-header">✓ Usar assim</div>
+              <div class="color-usage-body">
+                <div class="color-usage-example" style="background: rgba(27,171,107,0.1); border: 1px solid rgba(27,171,107,0.25); color: #0d7a4a; border-radius: 10px; padding: 12px; display: flex; align-items: center; gap: 8px; font-size: 13px; text-align: left;">
+                  <span style="font-size: 18px;">✅</span> Denúncia enviada com sucesso
+                </div>
+                <div class="color-usage-example" style="background: rgba(208,2,27,0.1); border: 1px solid rgba(208,2,27,0.25); color: #9b0014; border-radius: 10px; padding: 12px; display: flex; align-items: center; gap: 8px; font-size: 13px; text-align: left;">
+                  <span style="font-size: 18px;">❌</span> Falha no envio — tente novamente
+                </div>
+                <div class="color-usage-text">Sempre: ícone + fundo colorido + texto descritivo. Tripla redundância para acessibilidade.</div>
+              </div>
+            </div>
+            <div class="color-usage-card dont">
+              <div class="color-usage-header">✕ Evitar</div>
+              <div class="color-usage-body">
+                <div class="color-usage-example" style="background: #FFF; border: 1px solid #ddd; border-radius: 10px; padding: 12px; text-align: left;">
+                  <span style="display: inline-block; width: 12px; height: 12px; background: #1BAB6B; border-radius: 50;"></span>
+                  <span style="display: inline-block; width: 12px; height: 12px; background: #D0021B; border-radius: 50%; margin-left: 8px;"></span>
+                  <span style="display: inline-block; width: 12px; height: 12px; background: #F5A623; border-radius: 50%; margin-left: 8px;"></span>
+                </div>
+                <div class="color-usage-text">Nunca usar cor como <strong>único</strong> indicador de estado. Sem ícone/texto, daltônicos não distinguem estados.</div>
+                <div class="color-usage-example" style="background: #D0021B; color: #FFF; border-radius: 10px; padding: 14px;">
+                  Sua denúncia foi registrada!
+                </div>
+                <div class="color-usage-text">Nunca usar vermelho para sucesso ou verde para erro. Respeitar convenções universais de cor.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AZUL-ESCURO: DO / DON'T -->
+        <div class="subsection">
+          <h3 style="font-size: 17px;"><span class="icon">🔵</span> Azul-Escuro Noite #0D1B2A — Aplicação</h3>
+          <div class="color-usage-grid">
+            <div class="color-usage-card do">
+              <div class="color-usage-header">✓ Usar assim</div>
+              <div class="color-usage-body">
+                <div class="color-usage-example" style="background: #0D1B2A; color: #F2F2F2; border-radius: 10px; padding: 16px; text-align: left;">
+                  <div style="font-size: 11px; color: #A0AEC0; text-transform: uppercase; letter-spacing: 1px;">Recife, PE</div>
+                  <div style="font-size: 18px; font-weight: 700; margin-top: 4px;">Mapa de Denúncias</div>
+                </div>
+                <div class="color-usage-text">Background principal do app em dark mode. Headers, sidebar e cards de dados.</div>
+              </div>
+            </div>
+            <div class="color-usage-card dont">
+              <div class="color-usage-header">✕ Evitar</div>
+              <div class="color-usage-body">
+                <div class="color-usage-example" style="background: #0D1B2A; border-radius: 10px; padding: 14px;">
+                  <span style="background: #0D1B2A; color: #1A2D40; font-size: 13px;">Texto invisível sobre fundo igual</span>
+                </div>
+                <div class="color-usage-text">Evitar textos escuros sobre fundo azul-escuro. Sempre usar #F2F2F2 ou #A0AEC0 para texto sobre esse fundo.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Light & Dark Mode -->
+        <div class="subsection">
+          <h3><span class="icon">🌗</span> Comportamento Light Mode & Dark Mode</h3>
+          <p>A cor primária <code style="color: var(--cor-primaria); font-weight: 700;">#E84C1D</code> mantém-se idêntica em ambos os modos. Em dark mode, o fundo escuro eleva automaticamente o contraste do laranja, tornando os CTAs ainda mais impactantes.</p>
+
+          <div class="mode-comparison">
+            <div class="mode-panel light">
+              <div class="mode-panel-title">☀️ Light Mode</div>
+              <div class="mode-token"><div class="mode-token-color" style="background: #FFFFFF; border: 1px solid #ddd;"></div><span class="mode-token-name">Background</span><span class="mode-token-value">#FFFFFF</span></div>
+              <div class="mode-token"><div class="mode-token-color" style="background: #F2F2F2;"></div><span class="mode-token-name">Surface (cards)</span><span class="mode-token-value">#F2F2F2</span></div>
+              <div class="mode-token"><div class="mode-token-color" style="background: #3D3D3D;"></div><span class="mode-token-name">Texto principal</span><span class="mode-token-value">#3D3D3D</span></div>
+              <div class="mode-token"><div class="mode-token-color" style="background: #6E6E6E;"></div><span class="mode-token-name">Texto secundário</span><span class="mode-token-value">#6E6E6E</span></div>
+              <div class="mode-token"><div class="mode-token-color" style="background: #E84C1D;"></div><span class="mode-token-name">Primária (ação)</span><span class="mode-token-value">#E84C1D</span></div>
+              <div class="mode-token"><div class="mode-token-color" style="background: #DDDDDD;"></div><span class="mode-token-name">Bordas / Divisores</span><span class="mode-token-value">#DDDDDD</span></div>
+            </div>
+            <div class="mode-panel dark">
+              <div class="mode-panel-title">🌙 Dark Mode</div>
+              <div class="mode-token"><div class="mode-token-color" style="background: #0D1B2A;"></div><span class="mode-token-name">Background</span><span class="mode-token-value">#0D1B2A</span></div>
+              <div class="mode-token"><div class="mode-token-color" style="background: #1A2D40;"></div><span class="mode-token-name">Surface (cards)</span><span class="mode-token-value">#1A2D40</span></div>
+              <div class="mode-token"><div class="mode-token-color" style="background: #F2F2F2;"></div><span class="mode-token-name">Texto principal</span><span class="mode-token-value">#F2F2F2</span></div>
+              <div class="mode-token"><div class="mode-token-color" style="background: #A0AEC0;"></div><span class="mode-token-name">Texto secundário</span><span class="mode-token-value">#A0AEC0</span></div>
+              <div class="mode-token"><div class="mode-token-color" style="background: #E84C1D;"></div><span class="mode-token-name">Primária (ação)</span><span class="mode-token-value">#E84C1D</span></div>
+              <div class="mode-token"><div class="mode-token-color" style="background: #2D4460;"></div><span class="mode-token-name">Bordas / Divisores</span><span class="mode-token-value">#2D4460</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SEÇÃO 5 — DIREÇÃO DA LOGO
+           ========================================== -->
+      <section class="section" id="logo">
+        <div class="section-number">Seção 05</div>
+        <h2>Direção da Logo</h2>
+        <p class="section-description">
+          Combinação (símbolo + wordmark) com versão standalone do símbolo para ícone de app. O símbolo é construído pela fusão de pino de mapa, raio/seta de urgência e cluster de pontos coletivos.
+        </p>
+
+        <div class="callout callout-warning">
+          <span class="callout-icon">⚠️</span>
+          <div>
+            <strong>Logo temporária:</strong> as variações abaixo representam a <strong>direção criativa atual</strong> e servem como guia provisório até que a logo oficial seja finalizada por um designer. Os conceitos, proporções e regras de uso definidos aqui devem ser mantidos como referência — mas a arte final será substituída quando pronta.
+          </div>
+        </div>
+
+        <div class="subsection">
+          <h3><span class="icon">💡</span> Conceito Visual</h3>
+          <ul class="micro-list">
+            <li><span class="icon">📍</span> <strong>Pino de mapa</strong> — localiza o problema na cidade</li>
+            <li><span class="icon">⚡</span> <strong>Raio / seta</strong> — urgência, ação imediata, não espera</li>
+            <li><span class="icon">🔴</span> <strong>Cluster de pontos</strong> — pressão coletiva, acúmulo de denúncias</li>
+          </ul>
+          <p style="margin-top: var(--space-md);">O pino estilizado carrega internamente uma seta diagonal de 45° ascendente, que comunica tanto "problema identificado" quanto "situação que vai ser resolvida". Forma sólida, sem ornamentos, funcional de 16px (favicon) a outdoor.</p>
+        </div>
+
+        <div class="subsection">
+          <h3><span class="icon">🎨</span> Estilo Visual</h3>
+          <ul class="micro-list">
+            <li><span class="icon">◼️</span> Geométrico e sólido — sem gradientes no símbolo principal</li>
+            <li><span class="icon">🔤</span> Peso visual consistente com Inter Bold</li>
+            <li><span class="icon">↗️</span> Ângulo de 45° na seta interna — dinamismo sem agitação</li>
+            <li><span class="icon">⬜</span> Bordas levemente arredondadas — approachable, mas não infantil</li>
+          </ul>
+        </div>
+
+        <!-- Variações -->
+        <div class="subsection">
+          <h3><span class="icon">🔄</span> Variações da Logo</h3>
+          <div class="logo-variations">
+            <div class="logo-var-card">
+              <div class="logo-var-preview light">
+                <span class="logo-symbol" style="color: #E84C1D;">📍</span>
+                <span style="color: #0D1B2A; font-family: var(--font-primary);">Bora<span style="color: #0D1B2A;">Arrumar</span><span style="color: #E84C1D;">!</span></span>
+              </div>
+              <div class="logo-var-info">
+                <div class="logo-var-name">Principal (Colorida)</div>
+                <div class="logo-var-context">Splash screen, sobre branco/claro</div>
+              </div>
+            </div>
+            <div class="logo-var-card">
+              <div class="logo-var-preview dark">
+                <span class="logo-symbol" style="color: #E84C1D;">📍</span>
+                <span style="color: #FFFFFF; font-family: var(--font-primary);">Bora<span>Arrumar</span><span style="color: #E84C1D;">!</span></span>
+              </div>
+              <div class="logo-var-info">
+                <div class="logo-var-name">Invertida</div>
+                <div class="logo-var-context">Fundos escuros, dark mode</div>
+              </div>
+            </div>
+            <div class="logo-var-card">
+              <div class="logo-var-preview light">
+                <span class="logo-symbol" style="color: #0D1B2A;">📍</span>
+                <span style="color: #0D1B2A; font-family: var(--font-primary);">BoraArrumar!</span>
+              </div>
+              <div class="logo-var-info">
+                <div class="logo-var-name">Monocromática Escura</div>
+                <div class="logo-var-context">Impressão P&B, documentos</div>
+              </div>
+            </div>
+            <div class="logo-var-card">
+              <div class="logo-var-preview dark">
+                <span class="logo-symbol" style="color: #FFFFFF;">📍</span>
+                <span style="color: #FFFFFF; font-family: var(--font-primary);">BoraArrumar!</span>
+              </div>
+              <div class="logo-var-info">
+                <div class="logo-var-name">Monocromática Clara</div>
+                <div class="logo-var-context">Fundos escuros, impressão invertida</div>
+              </div>
+            </div>
+            <div class="logo-var-card">
+              <div class="logo-var-preview orange" style="border-radius: 20%;">
+                <span style="color: #FFFFFF; font-size: 42px;">📍</span>
+              </div>
+              <div class="logo-var-info">
+                <div class="logo-var-name">Símbolo Standalone</div>
+                <div class="logo-var-context">Ícone do app (iOS/Android), favicon</div>
+              </div>
+            </div>
+            <div class="logo-var-card">
+              <div class="logo-var-preview light" style="font-size: 16px;">
+                <span class="logo-symbol" style="color: #E84C1D; font-size: 18px;">📍</span>
+                <span style="color: #0D1B2A; font-family: var(--font-primary); font-size: 16px;">BoraArrumar<span style="color: #E84C1D;">!</span></span>
+              </div>
+              <div class="logo-var-info">
+                <div class="logo-var-name">Horizontal Compacta</div>
+                <div class="logo-var-context">Header do app, stories</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Construção -->
+        <div class="subsection">
+          <h3><span class="icon">📏</span> Zona de Proteção & Tamanho Mínimo</h3>
+          <ul class="micro-list">
+            <li><span class="icon">🔲</span> <strong>Zona de proteção:</strong> igual à altura da letra "B" do wordmark em todos os lados</li>
+            <li><span class="icon">📱</span> <strong>Mínimo digital:</strong> 32px de altura (versão combinada) / 16px (símbolo standalone)</li>
+            <li><span class="icon">🖨️</span> <strong>Mínimo impresso:</strong> 20mm de altura para versão combinada</li>
+          </ul>
+        </div>
+
+        <!-- Cores da logo -->
+        <div class="subsection">
+          <h3><span class="icon">🎯</span> Cores Estratégicas da Logo</h3>
+          <div class="color-grid" style="max-width: 700px;">
+            <div class="color-swatch">
+              <div class="color-swatch-preview" style="background: #E84C1D;">
+                <span class="contrast-sample" style="color: #FFFFFF;">Símbolo</span>
+              </div>
+              <div class="color-swatch-info">
+                <div class="color-swatch-name">Laranja Urgente</div>
+                <div class="color-swatch-hex">#E84C1D</div>
+                <div class="color-swatch-usage">Símbolo da logo + fundo do ícone de app</div>
+              </div>
+            </div>
+            <div class="color-swatch">
+              <div class="color-swatch-preview" style="background: #0D1B2A;">
+                <span class="contrast-sample" style="color: #FFFFFF;">Wordmark</span>
+              </div>
+              <div class="color-swatch-info">
+                <div class="color-swatch-name">Azul-Escuro Noite</div>
+                <div class="color-swatch-hex">#0D1B2A</div>
+                <div class="color-swatch-usage">Wordmark na versão principal</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout callout-info">
+          <span class="callout-icon">📐</span>
+          <div>
+            <strong>Grid de construção:</strong> símbolo em grid 24×24 unidades. Pino ocupa 18×20u; seta interna parte do centro (12×12u) em 45°. Verificar ratio de contraste mínimo de 4.5:1 (WCAG AA) sobre fundos do Google Maps (cinza médio, verde, azul água).
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SEÇÃO 6 — MASCOTE
+           ========================================== -->
+      <section class="section" id="mascote">
+        <div class="section-number">Seção 06</div>
+        <h2>Avaliação do Mascote</h2>
+        <p class="section-description">
+          Decisão estratégica sobre o uso de mascote na identidade visual do produto.
+        </p>
+
+        <div class="mascot-verdict">
+          <div class="mascot-verdict-icon">🚫</div>
+          <div>
+            <div class="mascot-verdict-title">Veredicto: Não — com ressalva estratégica</div>
+            <p class="mascot-verdict-text">
+              O BoraArrumar! não deve ter mascote no lançamento. A decisão é calculada, não por falta de criatividade.
+            </p>
+          </div>
+        </div>
+
+        <div class="subsection">
+          <h3><span class="icon">❌</span> Por que não faz sentido agora</h3>
+          <ul class="micro-list">
+            <li><span class="icon">👤</span> Mascote humanizado desloca o foco — o herói da plataforma é o <strong>cidadão</strong>, não um personagem</li>
+            <li><span class="icon">🧸</span> Risco de infantilização — oposto do tom combativo e sério da denúncia cívica</li>
+            <li><span class="icon">🎮</span> Apps com mascote (Duolingo, Clippy) têm jornadas lúdicas — denúncia urbana não é lúdica</li>
+            <li><span class="icon">💔</span> Mascote cria expectativa emocional que o poder público raramente honra</li>
+            <li><span class="icon">📉</span> Dilui a identidade técnica e de dados que diferencia o BoraArrumar!</li>
+          </ul>
+        </div>
+
+        <div class="subsection">
+          <h3><span class="icon">🔄</span> Quando reconsiderar</h3>
+          <p>Se a plataforma evoluir para gamificação forte com missões, rankings de bairro e recompensas frequentes — um ícone de identidade coletiva (não um personagem com rosto) pode ser introduzido. O símbolo do pino estilizado "ganha vida" em micro-animações sem se tornar personagem.</p>
+        </div>
+
+        <div class="subsection">
+          <h3><span class="icon">✨</span> Alternativa: Identidade em Movimento</h3>
+          <p>Em vez de mascote, o BoraArrumar! usa micro-interações com o símbolo da logo:</p>
+          <ul class="micro-list">
+            <li><span class="icon">📳</span> Pino <strong>"chacoalha"</strong> quando nova denúncia é registrada na área</li>
+            <li><span class="icon">🔄</span> Seta interna do símbolo vira <strong>loading indicator</strong> ao enviar</li>
+            <li><span class="icon">🎉</span> <strong>Confete laranja</strong> ao completar missão ou receber recompensa</li>
+          </ul>
+          <div class="callout callout-success" style="margin-top: var(--space-md);">
+            <span class="callout-icon">💡</span>
+            <div>Isso cria identidade emocional sem infantilizar — <strong>o símbolo é o mascote funcional</strong>.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SEÇÃO 7 — TOM DE VOZ
+           ========================================== -->
+      <section class="section" id="voz">
+        <div class="section-number">Seção 07</div>
+        <h2>Tom de Voz</h2>
+        <p class="section-description">
+          A identidade visual e o tom de voz são indissociáveis. Toda mensagem do BoraArrumar! segue princípios claros.
+        </p>
+
+        <div class="voice-grid">
+          <div class="voice-card">
+            <div class="voice-card-title">Ação Imperativa</div>
+            <p class="voice-card-text">Verbos de ação no imperativo. Convocar, não sugerir.</p>
+            <p class="voice-example">"Registra", "Manda", "Cobra", "Acompanha"</p>
+          </div>
+          <div class="voice-card">
+            <div class="voice-card-title">Linguagem Local</div>
+            <p class="voice-card-text">Linguagem nordestina sem caricatura — natural, não forçada.</p>
+            <p class="voice-example">"Bora resolver isso!"</p>
+          </div>
+          <div class="voice-card">
+            <div class="voice-card-title">Zero Eufemismo</div>
+            <p class="voice-card-text">Chamar o problema pelo nome. Sem rodeios.</p>
+            <p class="voice-example">"Buraco", "Vazamento", "Lixo acumulado"</p>
+          </div>
+          <div class="voice-card">
+            <div class="voice-card-title">Celebrar a Colaboração</div>
+            <p class="voice-card-text">Valorizar tanto quem reportou quanto quem resolveu — cidadão e gestão pública juntos.</p>
+            <p class="voice-example">"Juntos, resolvemos." — "A comunidade reportou, a gestão agiu."</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SEÇÃO 8 — COMPONENTES DE UI
+           ========================================== -->
+      <section class="section" id="componentes">
+        <div class="section-number">Seção 08</div>
+        <h2>Componentes de UI</h2>
+        <p class="section-description">
+          Biblioteca de componentes base para implementação no app. Todos seguem a identidade visual, tipografia e paleta definidos neste guia.
+        </p>
+
+        <!-- Botões -->
+        <div class="subsection">
+          <h3><span class="icon">🔘</span> Botões</h3>
+          <p>Todos os botões seguem a área de toque mínima de 48×48px (recomendação Google MD / Apple HIG). Fonte Inter Bold com tamanho mínimo de 14px.</p>
+
+          <div class="component-showcase">
+            <div class="component-label">Primário / Secundário / Outline / Ghost</div>
+            <div class="btn-row">
+              <button class="btn btn-primary">📍 Registrar Denúncia</button>
+              <button class="btn btn-secondary">Ver no Mapa</button>
+              <button class="btn btn-outline">Filtrar</button>
+              <button class="btn btn-ghost">Cancelar</button>
+            </div>
+          </div>
+
+          <div class="component-showcase">
+            <div class="component-label">Tamanhos — Small / Default / Large</div>
+            <div class="btn-row">
+              <button class="btn btn-primary btn-sm">Pequeno</button>
+              <button class="btn btn-primary">Padrão</button>
+              <button class="btn btn-primary btn-lg">Grande — CTA</button>
+            </div>
+          </div>
+
+          <div class="component-showcase">
+            <div class="component-label">Botão Ícone (FAB)</div>
+            <div class="btn-row">
+              <button class="btn btn-primary btn-icon" title="Adicionar denúncia">+</button>
+              <button class="btn btn-secondary btn-icon" title="Localização">📍</button>
+              <button class="btn btn-outline btn-icon" title="Filtrar">🔍</button>
+            </div>
+          </div>
+
+          <div class="code-block">
+<span class="code-comment">/* Tokens de Botão */</span>
+<span class="code-keyword">min-height</span>: <span class="code-number">48px</span>;          <span class="code-comment">/* touch target */</span>
+<span class="code-keyword">font-family</span>: <span class="code-string">'Inter'</span>;
+<span class="code-keyword">font-weight</span>: <span class="code-number">700</span>;          <span class="code-comment">/* Bold */</span>
+<span class="code-keyword">font-size</span>: <span class="code-number">15px</span>;
+<span class="code-keyword">border-radius</span>: <span class="code-number">10px</span>;
+<span class="code-keyword">background</span>: <span class="code-string">#E84C1D</span>;   <span class="code-comment">/* Laranja Urgente */</span>
+<span class="code-keyword">color</span>: <span class="code-string">#FFFFFF</span>;
+          </div>
+        </div>
+
+        <!-- Cards -->
+        <div class="subsection">
+          <h3><span class="icon">🃏</span> Cards de Denúncia</h3>
+          <p>Cards exibem denúncias com tag de categoria, descrição, metadados e contagem de apoios. Sombra sutil em light mode <code>rgba(0,0,0,0.08)</code> e densa em dark mode <code>rgba(0,0,0,0.40)</code>.</p>
+
+          <div class="cards-grid">
+            <div class="card">
+              <div class="card-image">📍</div>
+              <div class="card-body">
+                <span class="card-tag buraco">🔴 Buraco</span>
+                <h4 class="card-title">Cratera na Rua da Aurora</h4>
+                <p class="card-text">Buraco de mais de 1 metro na pista principal. Risco para motociclistas e pedestres.</p>
+                <div class="card-meta">
+                  <div class="card-meta-left">
+                    <span>📍 Boa Vista, Recife</span>
+                  </div>
+                  <span class="card-meta-votes">+47 apoios</span>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-image" style="background: linear-gradient(135deg, #F5A623 0%, #e89b30 100%);">💡</div>
+              <div class="card-body">
+                <span class="card-tag iluminacao">🟡 Iluminação</span>
+                <h4 class="card-title">Poste apagado há 2 semanas</h4>
+                <p class="card-text">Trecho completamente escuro na calçada lateral. Moradores relatam insegurança à noite.</p>
+                <div class="card-meta">
+                  <div class="card-meta-left">
+                    <span>📍 Espinheiro, Recife</span>
+                  </div>
+                  <span class="card-meta-votes">+23 apoios</span>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-image" style="background: linear-gradient(135deg, #1BAB6B 0%, #16a85c 100%);">🗑️</div>
+              <div class="card-body">
+                <span class="card-tag lixo">🟠 Lixo acumulado</span>
+                <h4 class="card-title">Descarte irregular no canal</h4>
+                <p class="card-text">Acúmulo de lixo doméstico e entulho na margem do canal. Mau cheiro e risco sanitário.</p>
+                <div class="card-meta">
+                  <div class="card-meta-left">
+                    <span>📍 Afogados, Recife</span>
+                  </div>
+                  <span class="card-meta-votes">+89 apoios</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inputs -->
+        <div class="subsection">
+          <h3><span class="icon">📝</span> Inputs</h3>
+          <p>Campos de formulário com estados claros (default, focus, success, error). Fonte Inter 15px, min-height de 48px para área de toque adequada.</p>
+
+          <div class="component-showcase" style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-xl);">
+            <div>
+              <div class="input-group">
+                <label class="input-label" for="input-default">Localização da denúncia</label>
+                <input class="input-field" type="text" id="input-default" placeholder="Ex: Rua da Aurora, 234 — Boa Vista">
+              </div>
+              <div class="input-group">
+                <label class="input-label" for="input-focus">Tipo do problema</label>
+                <input class="input-field" type="text" id="input-focus" value="Buraco na via" style="border-color: var(--cor-primaria); box-shadow: 0 0 0 3px rgba(232,76,29,0.1);">
+                <div class="input-hint" style="color: var(--cinza-medio);">ℹ️ Selecione a categoria mais adequada</div>
+              </div>
+            </div>
+            <div>
+              <div class="input-group">
+                <label class="input-label" for="input-success">CEP</label>
+                <input class="input-field success" type="text" id="input-success" value="50050-000">
+                <div class="input-hint success">✓ CEP verificado — Boa Vista, Recife</div>
+              </div>
+              <div class="input-group">
+                <label class="input-label" for="input-error">Descrição</label>
+                <input class="input-field error" type="text" id="input-error" value="">
+                <div class="input-hint error">✕ Campo obrigatório — descreva o problema</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="component-showcase">
+            <div class="component-label">Textarea</div>
+            <div class="input-group" style="max-width: 100%;">
+              <label class="input-label" for="textarea-desc">Descrição detalhada</label>
+              <textarea class="textarea-field" id="textarea-desc" placeholder="Descreva o problema com detalhes. Quanto mais informações, maior a pressão para resolver."></textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- Status -->
+        <div class="subsection">
+          <h3><span class="icon">🚦</span> Indicadores de Status</h3>
+          <p>Nunca usar cor como único indicador de estado — sempre acompanhar com ícone e/ou texto. Os 4 estados usam cores distintas em hue — nenhum par é confundível por deuteranopia ou protanopia.</p>
+
+          <div class="status-grid">
+            <div class="status-item success">
+              <div class="status-icon">✅</div>
+              <div class="status-content">
+                <div class="status-title">Denúncia enviada</div>
+                <div class="status-text">Problema registrado com sucesso. Acompanhe o status.</div>
+              </div>
+            </div>
+            <div class="status-item warning">
+              <div class="status-icon">⚠️</div>
+              <div class="status-content">
+                <div class="status-title">Aguardando confirmação</div>
+                <div class="status-text">Denúncia pendente de verificação pela comunidade.</div>
+              </div>
+            </div>
+            <div class="status-item error">
+              <div class="status-icon">❌</div>
+              <div class="status-content">
+                <div class="status-title">Falha no envio</div>
+                <div class="status-text">Erro de conexão. Tente novamente em alguns segundos.</div>
+              </div>
+            </div>
+            <div class="status-item info">
+              <div class="status-icon">ℹ️</div>
+              <div class="status-content">
+                <div class="status-title">Dica de uso</div>
+                <div class="status-text">Tire a foto na horizontal para maior clareza do problema.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SEÇÃO 9 — APLICAÇÃO NO PRODUTO
+           ========================================== -->
+      <section class="section" id="aplicacao">
+        <div class="section-number">Seção 09</div>
+        <h2>Aplicação no Produto</h2>
+        <p class="section-description">
+          Simulação das telas principais do app com a identidade visual aplicada: mapa de denúncias e feed de atividades.
+        </p>
+
+        <!-- Phone Mockups — 3 Telas do App Real -->
+        <div class="phone-showcase">
+
+          <!-- ============ TELA 1: MAPA ============ -->
+          <div class="phone-mockup">
+            <div class="phone-frame">
+              <div class="phone-notch"></div>
+              <div class="phone-screen">
+                <!-- Header -->
+                <div class="app-header">
+                  <div class="app-header-left">
+                    <span class="app-hamburger">☰</span>
+                    <div>
+                      <div class="app-header-location">📍 Recife, PE</div>
+                      <div class="app-header-sub">Monitoramento em Tempo Real</div>
+                    </div>
+                  </div>
+                  <div class="app-header-icon">🔔</div>
+                </div>
+
+                <!-- Filter Chips -->
+                <div class="app-filter-row">
+                  <span class="app-chip active">● Todos</span>
+                  <span class="app-chip">🏠 Esgoto</span>
+                  <span class="app-chip">🗑️ Lixo</span>
+                  <span class="app-chip">💧 Água</span>
+                </div>
+
+                <!-- Map -->
+                <div class="app-map">
+                  <div class="app-map-road" style="top: 60px; left: 0; right: 0; height: 3px;"></div>
+                  <div class="app-map-road" style="top: 130px; left: 20%; right: 10%; height: 3px;"></div>
+                  <div class="app-map-road" style="top: 0; bottom: 0; left: 45%; width: 3px; height: 100%;"></div>
+                  <div class="app-map-road" style="top: 30px; left: 75%; width: 3px; height: 200px;"></div>
+
+                  <div class="app-map-marker" style="top: 35px; left: 25px; background: #F5A623;">🏠</div>
+                  <div class="app-map-marker" style="top: 50px; left: 55px; background: var(--cor-primaria);">⚠</div>
+                  <div class="app-map-marker" style="top: 100px; left: 200px; background: var(--verde-resolvido);">🗑️</div>
+                  <div class="app-map-marker" style="top: 180px; left: 120px; background: var(--cor-primaria); width: 28px; height: 28px; font-size: 12px;">💧</div>
+                </div>
+
+                <!-- Report Button -->
+                <div class="app-report-btn">🏠 Reportar Problema</div>
+
+                <!-- Stats Bar -->
+                <div class="app-stats-bar">
+                  <div class="app-stat">
+                    <div class="app-stat-number primary-num">20</div>
+                    <div class="app-stat-label">Ocorrências</div>
+                  </div>
+                  <div class="app-stat">
+                    <div class="app-stat-number secondary-num">0</div>
+                    <div class="app-stat-label">Resolvidas</div>
+                  </div>
+                </div>
+
+                <!-- Bottom Nav -->
+                <div class="app-bottom-nav">
+                  <div class="app-nav-item active">🏠</div>
+                  <div class="app-nav-item">📊</div>
+                  <div class="app-nav-fab">+</div>
+                  <div class="app-nav-item">🏆</div>
+                  <div class="app-nav-item">👤</div>
+                </div>
+              </div>
+            </div>
+            <div class="phone-label">Tela — Mapa Inteligente</div>
+            <p class="phone-label-desc">Dark mode com filtros por categoria, marcadores de problemas, botão CTA primário (#E84C1D) e barra de estatísticas.</p>
+          </div>
+
+          <!-- ============ TELA 2: REPORTAR PROBLEMA ============ -->
+          <div class="phone-mockup">
+            <div class="phone-frame">
+              <div class="phone-notch"></div>
+              <div class="phone-screen">
+                <!-- Header -->
+                <div class="app-report-header">
+                  <div class="app-report-topbar">
+                    <span class="app-back">←</span>
+                    <div class="app-user-badge"><span class="app-user-dot"></span> Matheus</div>
+                  </div>
+                  <div class="app-report-title">Reportar<br>Problema</div>
+                  <div class="app-report-sub">Ajude sua comunidade reportando problemas urbanos</div>
+                </div>
+
+                <!-- Category Label -->
+                <div class="app-category-label">Tipo de Problema</div>
+
+                <!-- Category Grid -->
+                <div class="app-category-grid">
+                  <div class="app-category-card">
+                    <div class="app-category-icon" style="background: rgba(245,166,35,0.2);">🏠</div>
+                    <div class="app-category-name">Esgoto a céu aberto</div>
+                  </div>
+                  <div class="app-category-card">
+                    <div class="app-category-icon" style="background: rgba(26,115,232,0.2);">💧</div>
+                    <div class="app-category-name">Falta d'água</div>
+                  </div>
+                  <div class="app-category-card">
+                    <div class="app-category-icon" style="background: rgba(27,171,107,0.2);">🔧</div>
+                    <div class="app-category-name">Cano estourado / vazando</div>
+                  </div>
+                  <div class="app-category-card">
+                    <div class="app-category-icon" style="background: rgba(245,166,35,0.2);">🗑️</div>
+                    <div class="app-category-name">Acúmulo de lixo</div>
+                  </div>
+                  <div class="app-category-card">
+                    <div class="app-category-icon" style="background: rgba(208,2,27,0.2);">⚠️</div>
+                    <div class="app-category-name">Buraco na via</div>
+                  </div>
+                  <div class="app-category-card">
+                    <div class="app-category-icon" style="background: rgba(232,76,29,0.2);">🗑️</div>
+                    <div class="app-category-name">Lixo em local inapropriado</div>
+                  </div>
+                  <div class="app-category-card">
+                    <div class="app-category-icon" style="background: rgba(160,174,192,0.15);">🚶</div>
+                    <div class="app-category-name">Rua sem calçada</div>
+                  </div>
+                  <div class="app-category-card">
+                    <div class="app-category-icon" style="background: rgba(27,171,107,0.15);">🌿</div>
+                    <div class="app-category-name">Rua com mato</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="phone-label">Tela — Reportar Problema</div>
+            <p class="phone-label-desc">Grid de categorias com 8 tipos de problema. Cards em surface dark (#1A2D40) com ícones circulares coloridos.</p>
+          </div>
+
+          <!-- ============ TELA 3: EVIDÊNCIA + ENVIO ============ -->
+          <div class="phone-mockup">
+            <div class="phone-frame">
+              <div class="phone-notch"></div>
+              <div class="phone-screen">
+                <!-- Header (reuse report style) -->
+                <div class="app-report-header" style="padding-bottom: 8px;">
+                  <div class="app-report-topbar">
+                    <span class="app-back">←</span>
+                    <div class="app-user-badge"><span class="app-user-dot"></span> Matheus</div>
+                  </div>
+                </div>
+
+                <!-- Evidence Section -->
+                <div class="app-form-section">
+                  <div class="app-form-label">Evidência</div>
+                  <div class="app-photo-upload">
+                    <div class="app-photo-icon">📷</div>
+                    <div class="app-photo-text">Toque para adicionar foto</div>
+                  </div>
+                </div>
+
+                <!-- Description -->
+                <div class="app-form-section">
+                  <div class="app-form-label">Descrição</div>
+                  <textarea class="app-textarea" readonly>Descreva o problema brevemente...</textarea>
+                  <div class="app-char-count">0/160</div>
+                </div>
+
+                <!-- Location -->
+                <div class="app-form-section">
+                  <div class="app-form-label">Localização</div>
+                  <div class="app-location-card">
+                    <div class="app-location-icon">📍</div>
+                    <div class="app-location-info">
+                      <div class="app-location-title">Localização detectada</div>
+                      <div class="app-location-address">Rua Uriel De Holanda 1628, Linha Do Tiro, Recife — PE, 52131-155</div>
+                    </div>
+                    <span class="app-gps-badge">GPS ativo</span>
+                  </div>
+                </div>
+
+                <!-- Submit -->
+                <div class="app-submit-btn">Enviar Denúncia ➤</div>
+              </div>
+            </div>
+            <div class="phone-label">Tela — Enviar Denúncia</div>
+            <p class="phone-label-desc">Formulário de evidência com upload de foto, descrição limitada (160 caracteres) e GPS automático. Botão CTA primário (#E84C1D).</p>
+          </div>
+
+        </div>
+
+        <!-- Marcadores no Mapa -->
+        <div class="subsection">
+          <h3><span class="icon">📍</span> Sistema de Marcadores no Mapa</h3>
+          <p>Marcadores seguem uma escala visual progressiva de urgência baseada na quantidade de denúncias acumuladas.</p>
+
+          <div class="marker-legend">
+            <div class="marker-item">
+              <div class="marker-preview" style="background: var(--cor-primaria);"><span>1</span></div>
+              <div>
+                <div class="marker-info-title">Marcador Único</div>
+                <div class="marker-info-desc">Pino #E84C1D, número interno Inter Bold 12px branco</div>
+              </div>
+            </div>
+            <div class="marker-item">
+              <div class="marker-preview" style="background: #d14419; width: 44px; height: 44px;"><span>7</span></div>
+              <div>
+                <div class="marker-info-title">Cluster 2–9</div>
+                <div class="marker-info-desc">Pino maior, laranja escurecido 10%</div>
+              </div>
+            </div>
+            <div class="marker-item">
+              <div class="marker-preview" style="background: var(--amarelo-pendente); border: 2px solid var(--cor-primaria); width: 44px; height: 44px;"><span>28</span></div>
+              <div>
+                <div class="marker-info-title">Cluster 10–49</div>
+                <div class="marker-info-desc">Fundo âmbar #F5A623, borda laranja</div>
+              </div>
+            </div>
+            <div class="marker-item">
+              <div class="marker-preview" style="background: var(--vermelho-critico); border: 3px solid var(--cor-primaria); width: 48px; height: 48px;"><span>72</span></div>
+              <div>
+                <div class="marker-info-title">Cluster 50+</div>
+                <div class="marker-info-desc">Fundo vermelho #D0021B, borda grossa laranja, Bold</div>
+              </div>
+            </div>
+            <div class="marker-item">
+              <div class="marker-preview" style="background: var(--verde-resolvido);"><span>✓</span></div>
+              <div>
+                <div class="marker-info-title">Resolvido</div>
+                <div class="marker-info-desc">Pino verde #1BAB6B com ícone ✓</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- App Icon -->
+        <div class="subsection">
+          <h3><span class="icon">📱</span> Ícone do App</h3>
+          <ul class="micro-list">
+            <li><span class="icon">🟠</span> <strong>Fundo:</strong> #E84C1D (Laranja Urgente), arredondamento iOS/Android padrão</li>
+            <li><span class="icon">⬜</span> <strong>Símbolo:</strong> pino com seta, cor branca #FFFFFF</li>
+            <li><span class="icon">📐</span> <strong>Proporção:</strong> símbolo em 60% da área do ícone</li>
+            <li><span class="icon">📤</span> <strong>Exportar:</strong> 1024×1024px (master), 512, 256, 192, 144, 96, 72, 48px</li>
+          </ul>
+        </div>
+
+        <!-- Splash Screen -->
+        <div class="subsection">
+          <h3><span class="icon">🚀</span> Splash Screen</h3>
+          <ul class="micro-list">
+            <li><span class="icon">🎨</span> <strong>Fundo:</strong> #FFFFFF (light) / #0D1B2A (dark)</li>
+            <li><span class="icon">📍</span> <strong>Logo:</strong> centralizada, variação principal colorida</li>
+            <li><span class="icon">💬</span> <strong>Tagline:</strong> "Cidade com defeito? Cobra!" — Inter Regular 16px, #6E6E6E</li>
+            <li><span class="icon">✨</span> <strong>Animação:</strong> símbolo faz drop (cai como pino cravado no mapa) + wordmark aparece em fade-in</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SEÇÃO 10 — ACESSIBILIDADE
+           ========================================== -->
+      <section class="section" id="acessibilidade">
+        <div class="section-number">Seção 10</div>
+        <h2>Acessibilidade Visual</h2>
+        <p class="section-description">
+          Diretrizes obrigatórias de acessibilidade seguindo WCAG 2.1, otimizadas para uso mobile em deslocamento.
+        </p>
+
+        <!-- Cards de princípios -->
+        <div class="a11y-grid">
+          <div class="a11y-card">
+            <div class="a11y-card-icon">👆</div>
+            <h4 class="a11y-card-title">Área de Toque</h4>
+            <p class="a11y-card-text">
+              Mínimo absoluto: <strong>44×44px</strong> por elemento interativo (Apple HIG / Google MD). Recomendado: <strong>48×48px</strong> para botões principais. Espaçamento entre clicáveis adjacentes: mínimo <strong>8px</strong>.
+            </p>
+          </div>
+          <div class="a11y-card">
+            <div class="a11y-card-icon">📏</div>
+            <h4 class="a11y-card-title">Tamanho de Fonte</h4>
+            <p class="a11y-card-text">
+              Corpo de texto mínimo <strong>14px</strong> (recomendado 16px). Labels mínimo <strong>11px</strong>. Botões e CTAs mínimo <strong>14px bold</strong>. Dados no mapa: <strong>10px</strong> Space Grotesk.
+            </p>
+          </div>
+          <div class="a11y-card">
+            <div class="a11y-card-icon">📖</div>
+            <h4 class="a11y-card-title">Leitura Rápida Mobile</h4>
+            <p class="a11y-card-text">
+              Line-height mínimo: <strong>1.5×</strong> o tamanho da fonte. Máximo <strong>55–65 caracteres</strong> por linha. Evitar blocos acima de 3 linhas. Usar bullets para instruções.
+            </p>
+          </div>
+          <div class="a11y-card">
+            <div class="a11y-card-icon">🎨</div>
+            <h4 class="a11y-card-title">Alertas — Cor + Ícone + Texto</h4>
+            <p class="a11y-card-text">
+              Nunca cor como único indicador. Sempre: <strong>ícone ✓/⚠/✕/ℹ</strong> + fundo colorido + texto descritivo. Verificar com Sim Daltonism ou Color Oracle.
+            </p>
+          </div>
+        </div>
+
+        <!-- Contraste WCAG -->
+        <div class="subsection">
+          <h3><span class="icon">🔍</span> Contraste — WCAG 2.1</h3>
+          <table class="a11y-table">
+            <thead>
+              <tr>
+                <th>Combinação</th>
+                <th>Ratio</th>
+                <th>Nível</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <span style="display: inline-flex; align-items: center; gap: 8px;">
+                    <span style="width: 20px; height: 20px; background: #E84C1D; border-radius: 4px; display: inline-block;"></span>
+                    Laranja #E84C1D sobre branco
+                  </span>
+                </td>
+                <td style="font-family: var(--font-secondary); font-weight: 600;">~4.8:1</td>
+                <td>AA</td>
+                <td><span class="a11y-badge pass">✓ Aprovado</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <span style="display: inline-flex; align-items: center; gap: 8px;">
+                    <span style="width: 20px; height: 20px; background: #0D1B2A; border-radius: 4px; display: inline-block;"></span>
+                    Azul-escuro #0D1B2A sobre branco
+                  </span>
+                </td>
+                <td style="font-family: var(--font-secondary); font-weight: 600;">~18.1:1</td>
+                <td>AAA</td>
+                <td><span class="a11y-badge pass">✓ Aprovado</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <span style="display: inline-flex; align-items: center; gap: 8px;">
+                    <span style="width: 20px; height: 20px; background: #E84C1D; border-radius: 4px; display: inline-block;"></span>
+                    Texto branco sobre laranja #E84C1D
+                  </span>
+                </td>
+                <td style="font-family: var(--font-secondary); font-weight: 600;">~4.8:1</td>
+                <td>AA</td>
+                <td><span class="a11y-badge pass">✓ Aprovado</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <span style="display: inline-flex; align-items: center; gap: 8px;">
+                    <span style="width: 20px; height: 20px; background: #6E6E6E; border-radius: 4px; display: inline-block;"></span>
+                    Cinza médio #6E6E6E sobre branco
+                  </span>
+                </td>
+                <td style="font-family: var(--font-secondary); font-weight: 600;">~4.6:1</td>
+                <td>AA</td>
+                <td><span class="a11y-badge warn">⚠ Não usar &lt;14px</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Tabela de fontes mínimas -->
+        <div class="subsection">
+          <h3><span class="icon">🔤</span> Tamanhos Mínimos de Fonte por Contexto</h3>
+          <table class="a11y-table">
+            <thead>
+              <tr>
+                <th>Contexto</th>
+                <th>Mínimo</th>
+                <th>Recomendado</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Corpo de texto</td>
+                <td>14px</td>
+                <td>16px — facilita leitura em deslocamento</td>
+              </tr>
+              <tr>
+                <td>Labels e captions</td>
+                <td>11px</td>
+                <td>12px — abaixo disso perda de legibilidade Inter</td>
+              </tr>
+              <tr>
+                <td>Botões e CTAs</td>
+                <td>14px</td>
+                <td>16px bold — área de toque mínima 44×44px</td>
+              </tr>
+              <tr>
+                <td>Dados no mapa</td>
+                <td>10px</td>
+                <td>11–12px Space Grotesk — numerais claros</td>
+              </tr>
+              <tr>
+                <td>Avisos legais</td>
+                <td>10px</td>
+                <td>10px aceitável se baixo contraste de cor</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout-warning">
+          <span class="callout-icon">⚠️</span>
+          <div>
+            <strong>Daltonismo:</strong> Os 4 estados de cor (verde, amarelo, vermelho, azul) usam hues distintas — nenhum par é confundível por deuteranopia ou protanopia. Verificar sempre com <strong>Sim Daltonism</strong> ou <strong>Color Oracle</strong> antes de release.
+          </div>
+        </div>
+
+        <!-- Touch target -->
+        <div class="subsection">
+          <h3><span class="icon">👆</span> Área de Toque — Especificações</h3>
+          <table class="a11y-table">
+            <thead>
+              <tr>
+                <th>Elemento</th>
+                <th>Mínimo</th>
+                <th>Recomendado</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Elemento interativo genérico</td>
+                <td>44×44px</td>
+                <td>Apple HIG / Google MD</td>
+              </tr>
+              <tr>
+                <td>Botões principais</td>
+                <td>44×44px</td>
+                <td>48×48px</td>
+              </tr>
+              <tr>
+                <td>Marcadores no mapa</td>
+                <td>32×32px</td>
+                <td>Área de toque expandida 44×44px via padding</td>
+              </tr>
+              <tr>
+                <td>Espaçamento entre clicáveis</td>
+                <td>8px</td>
+                <td>Mínimo entre elementos adjacentes</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           FOOTER
+           ========================================== -->
+      <footer class="doc-footer">
+        <div class="doc-footer-brand">Bora<span>Arrumar!</span></div>
+        <p>Manual Visual Técnico — Brand Identity & Design System</p>
+        <p>GovTech • Inteligência Urbana • Participação Popular</p>
+        <p style="margin-top: var(--space-md); opacity: 0.5;">BoraArrumar! © 2025 — Confidencial</p>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- ============================================
+       SCRIPTS
+       ============================================ -->
+  <script>
+    // Mobile sidebar toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const sidebar = document.getElementById('sidebar');
+    const backdrop = document.getElementById('sidebarBackdrop');
+
+    menuToggle.addEventListener('click', () => {
+      sidebar.classList.toggle('open');
+      backdrop.classList.toggle('show');
+    });
+
+    backdrop.addEventListener('click', () => {
+      sidebar.classList.remove('open');
+      backdrop.classList.remove('show');
+    });
+
+    // Active nav link on scroll
+    const sections = document.querySelectorAll('.section, .hero');
+    const navLinks = document.querySelectorAll('.sidebar-nav a');
+
+    const observerOptions = {
+      rootMargin: '-20% 0px -70% 0px',
+      threshold: 0
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.id;
+          navLinks.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, observerOptions);
+
+    sections.forEach(section => {
+      if (section.id) observer.observe(section);
+    });
+
+    // Close sidebar on nav link click (mobile)
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        if (window.innerWidth <= 1024) {
+          sidebar.classList.remove('open');
+          backdrop.classList.remove('show');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
